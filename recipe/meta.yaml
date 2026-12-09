@@ -1,5 +1,5 @@
 {% set name = "slack-bolt" %}
-{% set version = "1.31.0" %}
+{% set version = "1.31.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/slack_bolt-{{ version }}.tar.gz
-  sha256: 96ed3ecaaf5b1ef7691374b2751740af0c78e8676e1999f0e3acd3b3fd90da19
+  sha256: 2949240d2bf17a6f4570d9d09146dc41244a0f895eb24d542ce21935d979fc47
 
 build:
   noarch: python
